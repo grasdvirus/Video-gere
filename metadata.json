@@ -1,0 +1,6 @@
+{
+  "name": "StudioPub AI",
+  "description": "Générateur intelligent de publicités vidéo et de scripts de présentation avec voix-off IA et rendu de séquences d'animation Veo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
